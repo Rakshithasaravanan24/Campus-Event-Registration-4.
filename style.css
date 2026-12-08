@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #172554;
+}
+
+/* Navbar */
+header {
+    background: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #243c91;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+/* Homepage */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #f4f3ff;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #243c91;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #3457e5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Events */
+#events {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+#events h2 {
+    margin-bottom: 35px;
+}
+
+.event-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    width: 30%;
+    min-width: 230px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.event-card h3,
+.event-card p,
+.event-card a {
+    margin: 15px;
+}
+
+.event-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+.event-card a {
+    display: inline-block;
+    color: #3457e5;
+    text-decoration: none;
+}
+
+/* Registration */
+.registration {
+    background: #f4f3ff;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.registration h2 {
+    margin-bottom: 25px;
+}
+
+form {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 7px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #3457e5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #101a3c;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+}
